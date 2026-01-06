@@ -1,0 +1,103 @@
+*{
+box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  
+}
+
+body{
+  text-align: center;
+  background-color: #f0f2f5;
+}
+.conteaner{
+  text-align: center;
+  margin: 0 auto;
+  width: 70%;
+  padding: 20px;
+}
+.title{
+  width: 450px;
+   margin: 0 auto;
+}
+.title h1{
+  color: rgb(17, 111, 235);
+  font-size: 60px;
+  font-weight: bold;
+  margin: 20px;
+}
+.title p{
+  font-size: 24px;
+
+}
+
+form{
+  width:360px;
+ margin: 0 auto;
+
+}
+.login-box{
+  background-color:#ffff;
+  padding:10;
+  border-radius: 8px;
+  text-align: center;
+  
+}
+
+.login-box input{
+  width: 100%;
+  padding: 14px;
+  margin-bottom:12px;
+  font-size: 17px;
+  border-radius: 6px;
+  border:#ddd 1px solid;
+}
+
+.log-btn{
+  width:100%;
+  padding: 14px;
+  background-color: #0866ff;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.login-box a{
+
+  display: block;
+  color: #0866ff;
+  font-size: 14px;
+  font-weight: 500px;
+  text-decoration: none;
+  margin: 16px;
+}
+hr{
+  margin: 20px 16px;
+  border: 1px solid #DADDE1;
+ 
+}
+
+.Cr{
+  border: none;
+  border-radius: 6px;
+  font-size: 17px;
+  padding: 0  16px;
+  font-weight: bold;
+  line-height: 48px;
+  color: #fff;
+  background-color: #42b72a;
+}
+
+.create{
+  border-top: none;
+  color: #1c1e21;
+  font-size: 14px;
+  font-weight: 400px;
+  
+}
+ .create a{
+  color: inherit;
+  font-size: 14px;
+  font-weight:bold;
+  text-decoration: none;
+
+ }
